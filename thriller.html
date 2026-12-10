@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thriller Movies - Prime Video</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Featured banner */
+    .banner {
+      padding: 90px 8%;
+      background: linear-gradient(90deg, #00050d 35%, rgba(22, 160, 133, 0.55)), #0b2c26;
+    }
+    .banner .badge { background: #16a085; }
+    .banner h2 { font-size: 46px; margin-bottom: 12px; }
+    .banner p { color: #c5d0d9; max-width: 520px; margin-bottom: 22px; font-size: 18px; }
+    .meta { color: #8a99a6; font-size: 14px; margin-bottom: 18px; }
+
+    .back { display: inline-block; margin: 25px 8% 0; color: #00a8e1; text-decoration: none; }
+    .back:hover { text-decoration: underline; }
+
+    /* Movie grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .movie {
+      background: #1f2e3d;
+      border-radius: 10px;
+      overflow: hidden;
+      text-align: left;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .movie:hover { transform: translateY(-8px); box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); }
+    .thumb { height: 240px; display: flex; align-items: flex-end; padding: 12px; font-size: 40px; }
+    .info { padding: 14px; }
+    .info h3 { font-size: 17px; margin-bottom: 4px; color: #fff; }
+    .info p { color: #8a99a6; font-size: 13px; margin-bottom: 12px; }
+    .rating { color: #f5c518; font-weight: bold; }
+    .info .btn { padding: 8px 16px; font-size: 14px; width: 100%; text-align: center; }
+
+    .t1 { background: linear-gradient(160deg, #16a085, #0b2c26); }
+    .t2 { background: linear-gradient(160deg, #1abc9c, #0b2c28); }
+    .t3 { background: linear-gradient(160deg, #34495e, #0f171e); }
+    .t4 { background: linear-gradient(160deg, #2c3e50, #05080c); }
+    .t5 { background: linear-gradient(160deg, #c0392b, #2c0b0b); }
+    .t6 { background: linear-gradient(160deg, #8e44ad, #1a0b2c); }
+    .t7 { background: linear-gradient(160deg, #2980b9, #0b1a2c); }
+    .t8 { background: linear-gradient(160deg, #7f8c8d, #1c2224); }
+
+    /* Other genres */
+    .genres { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin-top: 25px; }
+    .genres a {
+      padding: 12px 28px;
+      border: 2px solid #00a8e1;
+      border-radius: 30px;
+      color: #fff;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .genres a:hover { background: #00a8e1; }
+
+    @media (max-width: 800px) {
+      .banner { padding: 60px 6%; }
+      .banner h2 { font-size: 30px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">prime</h1>
+    <nav class="links">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#benefits">Benefits</a>
+      <a href="index.html#video">Prime Video</a>
+      <a href="index.html#plans">Plans</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <div class="nav-right">
+      <input type="search" class="search" placeholder="Search movies, shows...">
+      <a href="index.html#contact" class="btn small">Sign In</a>
+    </div>
+  </header>
+
+  <a href="index.html#video" class="back">&larr; Back to Home</a>
+
+  <!-- Featured banner -->
+  <section class="banner">
+    <span class="badge">FEATURED THRILLER</span>
+    <h2>Movie Title Here</h2>
+    <p class="meta">2024 &nbsp;|&nbsp; 2h 05m &nbsp;|&nbsp; A 18+ &nbsp;|&nbsp; Thriller, Mystery</p>
+    <p>Write a short story line of the featured thriller here. Keep it two lines.</p>
+    <a href="#" class="btn">&#9654; Watch Now</a>
+    <a href="#" class="btn outline">+ Watchlist</a>
+  </section>
+
+  <!-- Movies grid -->
+  <section class="section">
+    <h2>Thriller Movies</h2>
+    <p class="section-sub">Edit titles, years and ratings as per your project</p>
+
+    <div class="grid">
+      <div class="movie">
+        <div class="thumb t1">&#128373;</div>
+        <div class="info">
+          <h3>Thriller Movie 1</h3>
+          <p>2024 | <span class="rating">&#9733; 8.1</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t2">&#128269;</div>
+        <div class="info">
+          <h3>Thriller Movie 2</h3>
+          <p>2023 | <span class="rating">&#9733; 7.7</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t3">&#128302;</div>
+        <div class="info">
+          <h3>Thriller Movie 3</h3>
+          <p>2023 | <span class="rating">&#9733; 7.9</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t4">&#127769;</div>
+        <div class="info">
+          <h3>Thriller Movie 4</h3>
+          <p>2022 | <span class="rating">&#9733; 8.3</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t5">&#128274;</div>
+        <div class="info">
+          <h3>Thriller Movie 5</h3>
+          <p>2022 | <span class="rating">&#9733; 7.5</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t6">&#128065;</div>
+        <div class="info">
+          <h3>Thriller Movie 6</h3>
+          <p>2021 | <span class="rating">&#9733; 7.2</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t7">&#128371;</div>
+        <div class="info">
+          <h3>Thriller Movie 7</h3>
+          <p>2021 | <span class="rating">&#9733; 8.0</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t8">&#128246;</div>
+        <div class="info">
+          <h3>Thriller Movie 8</h3>
+          <p>2020 | <span class="rating">&#9733; 7.0</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Other genres -->
+  <section class="section alt">
+    <h2>Explore Other Genres</h2>
+    <div class="genres">
+      <a href="action.html">Action</a>
+      <a href="drama.html">Drama</a>
+      <a href="comedy.html">Comedy</a>
+      <a href="index.html#video">Originals</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="foot-cols">
+      <div>
+        <h4>Prime</h4>
+        <a href="index.html#benefits">Benefits</a>
+        <a href="index.html#plans">Plans</a>
+      </div>
+      <div>
+        <h4>Watch</h4>
+        <a href="index.html#video">Prime Video</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="index.html#contact">Contact</a>
+        <a href="index.html#home">Back to top</a>
+      </div>
+    </div>
+    <p class="copy">IWT Project | Made by: Your Name</p>
+  </footer>
+
+</body>
+</html>

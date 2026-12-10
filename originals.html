@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prime Originals - Prime Video</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Featured banner */
+    .banner {
+      padding: 90px 8%;
+      background: linear-gradient(90deg, #00050d 35%, rgba(0, 168, 225, 0.55)), #0b1f2c;
+    }
+    .banner h2 { font-size: 46px; margin-bottom: 12px; }
+    .banner p { color: #c5d0d9; max-width: 520px; margin-bottom: 22px; font-size: 18px; }
+    .meta { color: #8a99a6; font-size: 14px; margin-bottom: 18px; }
+
+    .back { display: inline-block; margin: 25px 8% 0; color: #00a8e1; text-decoration: none; }
+    .back:hover { text-decoration: underline; }
+
+    /* Show grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .movie {
+      background: #1f2e3d;
+      border-radius: 10px;
+      overflow: hidden;
+      text-align: left;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .movie:hover { transform: translateY(-8px); box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); }
+    .thumb { height: 240px; display: flex; align-items: flex-end; justify-content: space-between; padding: 12px; font-size: 40px; }
+    .orig-tag {
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      background: #00a8e1;
+      padding: 3px 8px;
+      border-radius: 4px;
+      align-self: flex-start;
+    }
+    .info { padding: 14px; }
+    .info h3 { font-size: 17px; margin-bottom: 4px; color: #fff; }
+    .info p { color: #8a99a6; font-size: 13px; margin-bottom: 12px; }
+    .rating { color: #f5c518; font-weight: bold; }
+    .info .btn { padding: 8px 16px; font-size: 14px; width: 100%; text-align: center; }
+
+    .t1 { background: linear-gradient(160deg, #00a8e1, #0b1f2c); }
+    .t2 { background: linear-gradient(160deg, #2980b9, #0b1a2c); }
+    .t3 { background: linear-gradient(160deg, #8e44ad, #1a0b2c); }
+    .t4 { background: linear-gradient(160deg, #16a085, #0b2c26); }
+    .t5 { background: linear-gradient(160deg, #e74c3c, #2c0b0b); }
+    .t6 { background: linear-gradient(160deg, #f39c12, #2c1d0b); }
+    .t7 { background: linear-gradient(160deg, #34495e, #0f171e); }
+    .t8 { background: linear-gradient(160deg, #27ae60, #0b2c15); }
+
+    /* Other genres */
+    .genres { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin-top: 25px; }
+    .genres a {
+      padding: 12px 28px;
+      border: 2px solid #00a8e1;
+      border-radius: 30px;
+      color: #fff;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .genres a:hover { background: #00a8e1; }
+
+    @media (max-width: 800px) {
+      .banner { padding: 60px 6%; }
+      .banner h2 { font-size: 30px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">prime</h1>
+    <nav class="links">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#benefits">Benefits</a>
+      <a href="index.html#video">Prime Video</a>
+      <a href="index.html#plans">Plans</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <div class="nav-right">
+      <input type="search" class="search" placeholder="Search movies, shows...">
+      <a href="index.html#contact" class="btn small">Sign In</a>
+    </div>
+  </header>
+
+  <a href="index.html#video" class="back">&larr; Back to Home</a>
+
+  <!-- Featured banner -->
+  <section class="banner">
+    <span class="badge">PRIME ORIGINAL</span>
+    <h2>Show Title Here</h2>
+    <p class="meta">2024 &nbsp;|&nbsp; 2 Seasons &nbsp;|&nbsp; A 18+ &nbsp;|&nbsp; Series</p>
+    <p>Write a short story line of the featured original series here. Keep it two lines.</p>
+    <a href="#" class="btn">&#9654; Watch Now</a>
+    <a href="#" class="btn outline">+ Watchlist</a>
+  </section>
+
+  <!-- Shows grid -->
+  <section class="section">
+    <h2>Prime Originals</h2>
+    <p class="section-sub">Edit titles, seasons and ratings as per your project</p>
+
+    <div class="grid">
+      <div class="movie">
+        <div class="thumb t1"><span class="orig-tag">PRIME ORIGINAL</span>&#127916;</div>
+        <div class="info">
+          <h3>Original Show 1</h3>
+          <p>2024 | 2 Seasons | <span class="rating">&#9733; 8.4</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t2"><span class="orig-tag">PRIME ORIGINAL</span>&#127909;</div>
+        <div class="info">
+          <h3>Original Show 2</h3>
+          <p>2023 | 1 Season | <span class="rating">&#9733; 7.9</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t3"><span class="orig-tag">PRIME ORIGINAL</span>&#127775;</div>
+        <div class="info">
+          <h3>Original Show 3</h3>
+          <p>2023 | 3 Seasons | <span class="rating">&#9733; 8.2</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t4"><span class="orig-tag">PRIME ORIGINAL</span>&#128250;</div>
+        <div class="info">
+          <h3>Original Show 4</h3>
+          <p>2022 | 2 Seasons | <span class="rating">&#9733; 7.7</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t5"><span class="orig-tag">PRIME ORIGINAL</span>&#127942;</div>
+        <div class="info">
+          <h3>Original Show 5</h3>
+          <p>2022 | 1 Season | <span class="rating">&#9733; 7.5</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t6"><span class="orig-tag">PRIME ORIGINAL</span>&#127902;</div>
+        <div class="info">
+          <h3>Original Show 6</h3>
+          <p>2021 | 4 Seasons | <span class="rating">&#9733; 8.6</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t7"><span class="orig-tag">PRIME ORIGINAL</span>&#127756;</div>
+        <div class="info">
+          <h3>Original Show 7</h3>
+          <p>2021 | 2 Seasons | <span class="rating">&#9733; 7.8</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+      <div class="movie">
+        <div class="thumb t8"><span class="orig-tag">PRIME ORIGINAL</span>&#127807;</div>
+        <div class="info">
+          <h3>Original Show 8</h3>
+          <p>2020 | 1 Season | <span class="rating">&#9733; 7.3</span></p>
+          <a href="#" class="btn">Watch Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Other genres -->
+  <section class="section alt">
+    <h2>Explore Other Genres</h2>
+    <div class="genres">
+      <a href="action.html">Action</a>
+      <a href="drama.html">Drama</a>
+      <a href="comedy.html">Comedy</a>
+      <a href="thriller.html">Thriller</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="foot-cols">
+      <div>
+        <h4>Prime</h4>
+        <a href="index.html#benefits">Benefits</a>
+        <a href="index.html#plans">Plans</a>
+      </div>
+      <div>
+        <h4>Watch</h4>
+        <a href="index.html#video">Prime Video</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="index.html#contact">Contact</a>
+        <a href="index.html#home">Back to top</a>
+      </div>
+    </div>
+    <p class="copy">IWT Project | Made by: Your Name</p>
+  </footer>
+
+</body>
+</html>
